@@ -7,7 +7,7 @@ function App() {
   // Handle number/operator click
   const handleClick = (value) => {
     // Reset if previous input was Error
-    if (input === "Error") setInput("");
+    if (input === "Govindha") setInput("");
 
     // Prevent starting with operator
     if (["+", "-", "*", "/"].includes(value) && input === "") return;
@@ -36,7 +36,10 @@ function App() {
       const evalResult = eval(input);
       setInput(evalResult.toString());
     } catch (error) {
-      setInput("Error");
+      setInput("Govindha");
+      setTimeout(() => {
+        setInput("0");
+      }, 4000);
     }
   };
 
